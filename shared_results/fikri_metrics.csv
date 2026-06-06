@@ -1,0 +1,7 @@
+dataset,method,seed,hardware,member,micro_f1,macro_f1,micro_precision,macro_precision,micro_recall,macro_recall,accuracy,train_time_sec,params_total_m,params_trainable_m,run_name,timestamp
+unfair_tos,thresholding,1,rtx3070ti,fikri,89.94,90.98,93.6,94.08,86.56,88.58,85.47,2.0,,,unfair_tos_thresholding_20260605042204,2026-06-05 10:05:20
+ag_news,thresholding,1,rtx3070ti,fikri,91.96,91.95,91.96,91.97,91.96,91.96,91.96,26.0,,,ag_news_thresholding_20260605042207,2026-06-05 10:05:20
+dbpedia,thresholding,1,rtx3070ti,fikri,98.06,98.06,98.06,98.06,98.06,98.06,98.06,94.0,,,dbpedia_thresholding_20260605042234,2026-06-05 10:05:20
+unfair_tos,bert_base,1,rtx3070ti,fikri,90.46,90.94,91.71,93.0,89.25,89.64,86.63,396.0,109.48,109.48,unfair_tos_bert_base_20260605055851,2026-06-05 10:05:20
+ag_news,bert_base,1,rtx3070ti,fikri,94.47,94.49,94.47,94.59,94.47,94.47,94.47,6720.0,109.48,109.48,ag_news_bert_base_20260605060531,2026-06-05 10:05:20
+dbpedia,bert_base,1,rtx3070ti,fikri,99.13,99.13,99.13,99.13,99.13,99.13,99.13,4800.0,109.48,109.48,dbpedia_bert_base_20260605075753,2026-06-05 10:05:20

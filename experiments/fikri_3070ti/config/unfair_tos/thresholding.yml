@@ -1,0 +1,16 @@
+data_name: unfair_tos
+data_dir: C:\Users\ADMIN\Documents\Kuliah Sayang V2\Kapita Selekta\KS-Proyek\experiments\fikri_3070ti\local_workspace\data_linear\unfair_tos
+train_path: C:\Users\ADMIN\Documents\Kuliah Sayang V2\Kapita Selekta\KS-Proyek\experiments\fikri_3070ti\local_workspace\data_linear\unfair_tos\train.txt
+test_path: C:\Users\ADMIN\Documents\Kuliah Sayang V2\Kapita Selekta\KS-Proyek\experiments\fikri_3070ti\local_workspace\data_linear\unfair_tos\test.txt
+seed: 1
+linear: true
+liblinear_options: -s 2 -B 1 -e 0.0001 -q
+linear_technique: thresholding
+eval_batch_size: 256
+monitor_metrics:
+- Micro-F1
+- Macro-F1
+metric_threshold: 0
+data_format: txt
+save_k_predictions: 1
+include_test_labels: true

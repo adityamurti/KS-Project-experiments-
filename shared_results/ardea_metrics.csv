@@ -1,0 +1,4 @@
+dataset,method,seed,hardware,member,micro_f1,macro_f1,micro_precision,macro_precision,micro_recall,macro_recall,accuracy,train_time_sec,params_total_m,params_trainable_m,run_name,timestamp
+unfair_tos,bert_small,1,rtx3070ti,ardea,68.7,69.95,,,,,68.7,196.0,28.76,28.76,unfair_tos_bert_small_20260606133913,2026-06-06 13:42:31
+ag_news,bert_small,1,rtx3070ti,ardea,94.08,94.08,,,,,94.08,1296.0,28.76,28.76,ag_news_bert_small_20260606134231,2026-06-06 14:04:08
+dbpedia,bert_small,1,rtx3070ti,ardea,98.92,98.92,,,,,98.92,1122.0,28.76,28.76,dbpedia_bert_small_20260606140409,2026-06-06 14:22:52

@@ -1,0 +1,41 @@
+# Python virtual environments (don't commit to git/Drive)
+proyek-ks/
+.venv-fikri/
+.venv-ardea/
+.venv-aditya/
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Large artifacts (use local WORKING_DIR instead)
+# Note: runs/ lives in WORKING_DIR (C:\Users\<member>\KS-Local\), not in Drive
+runs/
+data_linear/
+data_nn/
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+*.tmp
+*.bak
+*~

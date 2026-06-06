@@ -1,0 +1,4 @@
+dataset,method,seed,hardware,member,micro_f1,macro_f1,micro_precision,macro_precision,micro_recall,macro_recall,accuracy,train_time_sec,params_total_m,params_trainable_m,run_name,timestamp
+unfair_tos,distilbert,1,rtx3070ti,aditya,88.58,89.52,91.91,93.61,85.48,86.04,88.58,176.0,66.36,66.36,unfair_tos_distilbert_20260605224413,2026-06-05 22:47:11
+ag_news,distilbert,1,rtx3070ti,aditya,94.43,94.43,94.43,94.51,94.43,94.43,94.43,3432.0,66.36,66.36,ag_news_distilbert_20260605224711,2026-06-05 23:44:25
+dbpedia,distilbert,1,rtx3070ti,aditya,99.0,99.0,99.0,99.01,99.0,99.0,99.0,3423.0,66.36,66.36,dbpedia_distilbert_20260605234425,2026-06-06 00:41:29
